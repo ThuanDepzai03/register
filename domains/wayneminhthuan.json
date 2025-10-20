@@ -1,0 +1,10 @@
+{
+  "description": "Thuận's dev domain",
+  "subdomain": "wayneminhthuan",
+  "owner": {
+    "email": "thuanvillager24@gmail.com"
+  },
+  "record": {
+    "A": ["118.68.239.191"]
+  }
+}
